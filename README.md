@@ -11,3 +11,4 @@ Je bricole de la domotique, des petits jeux et une appli de sport pour ceux qui 
 - 🚗 [charge-heures-creuses](https://github.com/sebninja31/charge-heures-creuses) : charger la voiture électrique en heures creuses
 - 🏆 [jeu-des-points](https://github.com/sebninja31/jeu-des-points) : un jeu familial de missions pour Home Assistant
 - [alertes-ecole](https://github.com/sebninja31/alertes-ecole) : alertes Pronote et Educartable sur le téléphone (blueprint Home Assistant)
+- [tablette-accueil](https://github.com/sebninja31/tablette-accueil) : écran d'accueil pour tablette murale Home Assistant
