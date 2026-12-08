@@ -8,3 +8,5 @@ Je bricole de la domotique, des petits jeux et une appli de sport pour ceux qui 
 - 🎄 [sapin-noel](https://github.com/sebninja31/sapin-noel) : une carte Sapin de Noël pour Home Assistant
 - 🧊 [L'Îlot des Cubes](https://github.com/sebninja31/ilot-des-cubes) : un petit monde 3D à construire ([jouer](https://sebninja31.github.io/ilot-des-cubes/))
 - 💪 **De Zéro** : mon appli de coaching pour débutants, en préparation
+- - 🚗 [charge-heures-creuses](https://github.com/sebninja31/charge-heures-creuses) : charger la voiture électrique en heures creuses
+- 🏆 [jeu-des-points](https://github.com/sebninja31/jeu-des-points) : un jeu familial de missions pour Home Assistant
